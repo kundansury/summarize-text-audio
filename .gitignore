@@ -1,0 +1,49 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# dotenv
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Resources
+resources/output.mp3
+resources/image.jpg
+
+# IDEs
+.vscode/
+.idea/
+
+# SQLite DB
+*.sqlite3
+
+# Logs
+*.log
+
+# Pip cache
+pip-wheel-metadata/
+
+# Byte-compiled / optimized / DLL files
+*.pyd
+*.pyo
+*.pyd
+
+# Coverage
+.coverage
+htmlcov/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Editor directories and files
+
